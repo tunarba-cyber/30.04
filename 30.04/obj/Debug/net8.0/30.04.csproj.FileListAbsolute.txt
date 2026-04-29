@@ -1,0 +1,15 @@
+C:\Users\Pc\source\repos\30.04\30.04\bin\Debug\net8.0\30.04.exe
+C:\Users\Pc\source\repos\30.04\30.04\bin\Debug\net8.0\30.04.deps.json
+C:\Users\Pc\source\repos\30.04\30.04\bin\Debug\net8.0\30.04.runtimeconfig.json
+C:\Users\Pc\source\repos\30.04\30.04\bin\Debug\net8.0\30.04.dll
+C:\Users\Pc\source\repos\30.04\30.04\bin\Debug\net8.0\30.04.pdb
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\30.04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\30.04.AssemblyInfoInputs.cache
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\30.04.AssemblyInfo.cs
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\30.04.csproj.CoreCompileInputs.cache
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\30.04.sourcelink.json
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\30.04.dll
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\refint\30.04.dll
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\30.04.pdb
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\30.04.genruntimeconfig.cache
+C:\Users\Pc\source\repos\30.04\30.04\obj\Debug\net8.0\ref\30.04.dll
